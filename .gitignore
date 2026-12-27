@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.mlflow/
+mlruns/
+.DS_Store
